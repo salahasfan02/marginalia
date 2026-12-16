@@ -94,7 +94,7 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-Or download `marginalia.html` from the [latest release](https://github.com/salahasfan02/marginalia/releases/latest) and host it anywhere that serves static files. The page needs an internet connection the first time to load its two libraries and fonts.
+Or download the **Source code (zip)** from the [latest release](https://github.com/salahasfan02/marginalia/releases/latest) and host the folder anywhere that serves static files. The whole app is `index.html`. The page needs an internet connection the first time to load its two libraries and fonts.
 
 ## How it works
 
