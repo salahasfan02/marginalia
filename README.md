@@ -19,7 +19,7 @@
   <a href="https://github.com/salahasfan02/marginalia/releases/latest"><img src="https://img.shields.io/github/v/release/salahasfan02/marginalia?color=2346c4&label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/iPad-Apple%20Pencil-2346c4" alt="iPad and Apple Pencil">
   <img src="https://img.shields.io/badge/one%20file-no%20install-2346c4" alt="One file, no install">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-2346c4" alt="MIT licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-non--commercial-2346c4" alt="Non-commercial licence"></a>
 </p>
 
 ![A page of Pride and Prejudice with a highlight, an underline and handwritten-style notes in the ruled margin](screenshots/reader.jpg)
@@ -116,4 +116,4 @@ Everything stays on your device. Your PDFs and notes are never sent to a server.
 
 ## Licence
 
-[MIT](LICENSE)
+[PolyForm Noncommercial 1.0.0](LICENSE). Free for personal, study, research and other non-commercial use. You may not sell it, or use it to make money, without my written permission. Releases before this change (v1.0.0) were published under MIT.
